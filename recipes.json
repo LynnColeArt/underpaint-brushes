@@ -1,0 +1,561 @@
+[
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "ink-pearl",
+      "name": "Ink Pearl",
+      "size": 24,
+      "spacing": 0.08,
+      "pressure_size": [
+        [
+          0,
+          0.06
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "reed-rake",
+      "name": "Reed Rake",
+      "size": 60,
+      "spacing": 0.11,
+      "pressure_size": [
+        [
+          0,
+          0.3
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "tidal-wash",
+      "name": "Tidal Wash",
+      "size": 96,
+      "spacing": 0.16,
+      "flow": 0.65,
+      "pressure_opacity": true
+    }
+  },
+  {
+    "source": "makeup-atelier",
+    "recipe": {
+      "id": "foundation-sponge",
+      "name": "Foundation Sponge",
+      "template": "foundation-sponge",
+      "channel": "alpha",
+      "tip_layers": [
+        1
+      ]
+    }
+  },
+  {
+    "source": "makeup-atelier",
+    "recipe": {
+      "id": "powder-veil",
+      "name": "Powder Veil",
+      "template": "powder-veil",
+      "channel": "alpha",
+      "tip_layers": [
+        1
+      ]
+    }
+  },
+  {
+    "source": "makeup-atelier",
+    "recipe": {
+      "id": "eyeshadow-feather",
+      "name": "Eyeshadow Feather",
+      "template": "eyeshadow-feather",
+      "channel": "alpha",
+      "tip_layers": [
+        1
+      ]
+    }
+  },
+  {
+    "source": "makeup-atelier",
+    "recipe": {
+      "id": "mica-dust",
+      "name": "Mica Dust",
+      "template": "mica-dust",
+      "channel": "alpha",
+      "tip_layers": [
+        1
+      ]
+    }
+  },
+  {
+    "source": "makeup-atelier",
+    "recipe": {
+      "id": "wing-liner",
+      "name": "Wing Liner",
+      "template": "wing-liner",
+      "channel": "alpha",
+      "tip_layers": [
+        1
+      ]
+    }
+  },
+  {
+    "source": "makeup-atelier",
+    "recipe": {
+      "id": "petal-blush",
+      "name": "Petal Blush",
+      "template": "petal-blush",
+      "channel": "alpha",
+      "tip_layers": [
+        1
+      ]
+    }
+  },
+  {
+    "source": "makeup-atelier",
+    "recipe": {
+      "id": "sun-freckles",
+      "name": "Sun Freckles",
+      "template": "sun-freckles",
+      "channel": "alpha",
+      "tip_layers": [
+        1
+      ]
+    }
+  },
+  {
+    "source": "makeup-atelier",
+    "recipe": {
+      "id": "velvet-lip-stain",
+      "name": "Velvet Lip Stain",
+      "template": "velvet-lip-stain",
+      "channel": "alpha",
+      "tip_layers": [
+        1
+      ]
+    }
+  },
+  {
+    "source": "makeup-atelier",
+    "recipe": {
+      "id": "cheek-contour",
+      "name": "Cheek Contour",
+      "template": "cheek-contour",
+      "channel": "alpha",
+      "tip_layers": [
+        1
+      ]
+    }
+  },
+  {
+    "source": "makeup-atelier",
+    "recipe": {
+      "id": "detail-contour",
+      "name": "Detail Contour",
+      "template": "detail-contour",
+      "channel": "alpha",
+      "tip_layers": [
+        1
+      ]
+    }
+  },
+  {
+    "source": "makeup-atelier",
+    "recipe": {
+      "id": "soft-focus-blender",
+      "name": "Soft Focus Blender",
+      "template": "soft-focus-blender",
+      "channel": "alpha",
+      "tip_layers": [
+        1
+      ]
+    }
+  },
+  {
+    "source": "dry-bristle",
+    "recipe": {
+      "id": "flat-stamp",
+      "name": "Flat Stamp",
+      "template": "flat-stamp",
+      "channel": "alpha",
+      "tip_layers": [
+        1
+      ]
+    }
+  },
+  {
+    "source": "dry-bristle",
+    "recipe": {
+      "id": "dry-brush",
+      "name": "Dry Brush",
+      "template": "dry-brush",
+      "channel": "alpha",
+      "tip_layers": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  {
+    "source": "dry-bristle",
+    "recipe": {
+      "id": "scumble",
+      "name": "Scumble",
+      "template": "scumble",
+      "channel": "alpha",
+      "tip_layers": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  {
+    "source": "procedural",
+    "recipe": {
+      "id": "round-ink",
+      "name": "Round Ink",
+      "template": "round-ink",
+      "channel": "alpha",
+      "tip_layers": [
+        1
+      ]
+    }
+  },
+  {
+    "source": "procedural",
+    "recipe": {
+      "id": "soft-round",
+      "name": "Soft Round",
+      "template": "soft-round",
+      "channel": "alpha",
+      "tip_layers": [
+        1
+      ]
+    }
+  },
+  {
+    "source": "procedural",
+    "recipe": {
+      "id": "square-stamp",
+      "name": "Square Stamp",
+      "template": "square-stamp",
+      "channel": "alpha",
+      "tip_layers": [
+        1
+      ]
+    }
+  },
+  {
+    "source": "studio-media",
+    "recipe": {
+      "id": "gouache-flat",
+      "name": "Gouache Flat",
+      "template": "gouache-flat",
+      "channel": "alpha",
+      "tip_layers": [
+        1
+      ]
+    }
+  },
+  {
+    "source": "studio-media",
+    "recipe": {
+      "id": "oil-filbert",
+      "name": "Oil Filbert",
+      "template": "oil-filbert",
+      "channel": "alpha",
+      "tip_layers": [
+        1
+      ]
+    }
+  },
+  {
+    "source": "studio-media",
+    "recipe": {
+      "id": "watercolor-bloom",
+      "name": "Watercolor Bloom",
+      "template": "watercolor-bloom",
+      "channel": "alpha",
+      "tip_layers": [
+        1
+      ]
+    }
+  },
+  {
+    "source": "studio-media",
+    "recipe": {
+      "id": "charcoal-block",
+      "name": "Charcoal Block",
+      "template": "charcoal-block",
+      "channel": "alpha",
+      "tip_layers": [
+        1
+      ]
+    }
+  },
+  {
+    "source": "studio-media",
+    "recipe": {
+      "id": "graphite-grain",
+      "name": "Graphite Grain",
+      "template": "graphite-grain",
+      "channel": "alpha",
+      "tip_layers": [
+        1
+      ]
+    }
+  },
+  {
+    "source": "studio-media",
+    "recipe": {
+      "id": "sumi-pool",
+      "name": "Sumi Pool",
+      "template": "sumi-pool",
+      "channel": "alpha",
+      "tip_layers": [
+        1
+      ]
+    }
+  },
+  {
+    "source": "studio-media",
+    "recipe": {
+      "id": "split-nib",
+      "name": "Split Nib",
+      "template": "split-nib",
+      "channel": "alpha",
+      "tip_layers": [
+        1
+      ]
+    }
+  },
+  {
+    "source": "studio-media",
+    "recipe": {
+      "id": "dry-script",
+      "name": "Dry Script",
+      "template": "dry-script",
+      "channel": "alpha",
+      "tip_layers": [
+        1
+      ]
+    }
+  },
+  {
+    "source": "studio-media",
+    "recipe": {
+      "id": "scratch-pen",
+      "name": "Scratch Pen",
+      "template": "scratch-pen",
+      "channel": "alpha",
+      "tip_layers": [
+        1
+      ]
+    }
+  },
+  {
+    "source": "studio-media",
+    "recipe": {
+      "id": "broad-italic",
+      "name": "Broad Italic",
+      "template": "broad-italic",
+      "channel": "alpha",
+      "tip_layers": [
+        1
+      ]
+    }
+  },
+  {
+    "source": "studio-media",
+    "recipe": {
+      "id": "plume",
+      "name": "Plume",
+      "template": "plume",
+      "channel": "alpha",
+      "tip_layers": [
+        1
+      ]
+    }
+  },
+  {
+    "source": "studio-media",
+    "recipe": {
+      "id": "leaf-cluster",
+      "name": "Leaf Cluster",
+      "template": "leaf-cluster",
+      "channel": "alpha",
+      "tip_layers": [
+        1
+      ]
+    }
+  },
+  {
+    "source": "studio-media",
+    "recipe": {
+      "id": "silk-fur",
+      "name": "Silk Fur",
+      "template": "silk-fur",
+      "channel": "alpha",
+      "tip_layers": [
+        1
+      ]
+    }
+  },
+  {
+    "source": "studio-media",
+    "recipe": {
+      "id": "bark-fissure",
+      "name": "Bark Fissure",
+      "template": "bark-fissure",
+      "channel": "alpha",
+      "tip_layers": [
+        1
+      ]
+    }
+  },
+  {
+    "source": "studio-media",
+    "recipe": {
+      "id": "mineral-grit",
+      "name": "Mineral Grit",
+      "template": "mineral-grit",
+      "channel": "alpha",
+      "tip_layers": [
+        1
+      ]
+    }
+  },
+  {
+    "source": "studio-media",
+    "recipe": {
+      "id": "morning-mist",
+      "name": "Morning Mist",
+      "template": "morning-mist",
+      "channel": "alpha",
+      "tip_layers": [
+        1
+      ]
+    }
+  },
+  {
+    "source": "studio-media",
+    "recipe": {
+      "id": "sea-spray",
+      "name": "Sea Spray",
+      "template": "sea-spray",
+      "channel": "alpha",
+      "tip_layers": [
+        1
+      ]
+    }
+  },
+  {
+    "source": "studio-media",
+    "recipe": {
+      "id": "pollen-drift",
+      "name": "Pollen Drift",
+      "template": "pollen-drift",
+      "channel": "alpha",
+      "tip_layers": [
+        1
+      ]
+    }
+  },
+  {
+    "source": "studio-media",
+    "recipe": {
+      "id": "luminous-dust",
+      "name": "Luminous Dust",
+      "template": "luminous-dust",
+      "channel": "alpha",
+      "tip_layers": [
+        1
+      ]
+    }
+  },
+  {
+    "source": "studio-media",
+    "recipe": {
+      "id": "bokeh-air",
+      "name": "Bokeh Air",
+      "template": "bokeh-air",
+      "channel": "alpha",
+      "tip_layers": [
+        1
+      ]
+    }
+  },
+  {
+    "source": "studio-media",
+    "recipe": {
+      "id": "relief-knife",
+      "name": "Impasto Knife",
+      "template": "relief-knife",
+      "channel": "alpha",
+      "tip_layers": [
+        1
+      ]
+    }
+  },
+  {
+    "source": "studio-media",
+    "recipe": {
+      "id": "relief-clay",
+      "name": "Clay Build",
+      "template": "relief-clay",
+      "channel": "alpha",
+      "tip_layers": [
+        1
+      ]
+    }
+  },
+  {
+    "source": "studio-media",
+    "recipe": {
+      "id": "relief-chisel",
+      "name": "Chisel Cut",
+      "template": "relief-chisel",
+      "channel": "alpha",
+      "tip_layers": [
+        1
+      ]
+    }
+  },
+  {
+    "source": "studio-media",
+    "recipe": {
+      "id": "relief-hollow",
+      "name": "Soft Hollow",
+      "template": "relief-hollow",
+      "channel": "alpha",
+      "tip_layers": [
+        1
+      ]
+    }
+  },
+  {
+    "source": "studio-media",
+    "recipe": {
+      "id": "relief-pumice",
+      "name": "Pumice Ridge",
+      "template": "relief-pumice",
+      "channel": "alpha",
+      "tip_layers": [
+        1
+      ]
+    }
+  }
+]

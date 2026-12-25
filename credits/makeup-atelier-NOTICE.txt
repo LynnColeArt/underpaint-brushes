@@ -1,0 +1,3 @@
+Derived from Makeup Atelier by LynnColeArt, krita-brushes 2156d77, Apache 2.0.
+Original ImageGen source sheets and prompts preserved. The factory converts the
+Krita presets to Scoundrill dynamics and inverts grayscale tips to positive coverage.
