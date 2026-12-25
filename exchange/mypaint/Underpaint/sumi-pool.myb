@@ -1,0 +1,81 @@
+{
+  "version": 3,
+  "settings": {
+    "radius_logarithmic": {
+      "base_value": 3.1780538303479458,
+      "inputs": {
+        "pressure": [
+          [
+            0,
+            -3.6888794541139363
+          ],
+          [
+            0.5,
+            -1.1394342831883648
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    "opaque": {
+      "base_value": 0.85,
+      "inputs": {
+        "pressure": [
+          [
+            0,
+            -0.816
+          ],
+          [
+            0.5,
+            -0.255
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    "opaque_multiply": {
+      "base_value": 0,
+      "inputs": {
+        "pressure": [
+          [
+            0,
+            0
+          ],
+          [
+            0.05,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    "hardness": {
+      "base_value": 0.6122439894815928,
+      "inputs": {
+        "pressure": []
+      }
+    },
+    "dabs_per_actual_radius": {
+      "base_value": 6,
+      "inputs": {
+        "pressure": []
+      }
+    },
+    "smudge": {
+      "base_value": 0,
+      "inputs": {
+        "pressure": []
+      }
+    }
+  },
+  "description": "Sumi Pool"
+}

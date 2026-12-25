@@ -1,0 +1,81 @@
+{
+  "version": 3,
+  "settings": {
+    "radius_logarithmic": {
+      "base_value": 1.8718021769015913,
+      "inputs": {
+        "pressure": [
+          [
+            0,
+            -1.8971199848858813
+          ],
+          [
+            0.5,
+            -0.6161861394238168
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    "opaque": {
+      "base_value": 0.49140000000000006,
+      "inputs": {
+        "pressure": [
+          [
+            0,
+            -0.47174400000000005
+          ],
+          [
+            0.5,
+            -0.14742000000000005
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    "opaque_multiply": {
+      "base_value": 0,
+      "inputs": {
+        "pressure": [
+          [
+            0,
+            0
+          ],
+          [
+            0.05,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    "hardness": {
+      "base_value": 0.43414819816486605,
+      "inputs": {
+        "pressure": []
+      }
+    },
+    "dabs_per_actual_radius": {
+      "base_value": 3.571428571428571,
+      "inputs": {
+        "pressure": []
+      }
+    },
+    "smudge": {
+      "base_value": 0,
+      "inputs": {
+        "pressure": []
+      }
+    }
+  },
+  "description": "Graphite Grain"
+}

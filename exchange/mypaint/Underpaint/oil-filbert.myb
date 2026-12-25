@@ -1,0 +1,81 @@
+{
+  "version": 3,
+  "settings": {
+    "radius_logarithmic": {
+      "base_value": 3.4339872044851463,
+      "inputs": {
+        "pressure": [
+          [
+            0,
+            -2.120263536200091
+          ],
+          [
+            0.5,
+            -0.4620354595965588
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    "opaque": {
+      "base_value": 0.5044,
+      "inputs": {
+        "pressure": [
+          [
+            0,
+            -0.48422399999999993
+          ],
+          [
+            0.5,
+            -0.15132
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    "opaque_multiply": {
+      "base_value": 0,
+      "inputs": {
+        "pressure": [
+          [
+            0,
+            0
+          ],
+          [
+            0.05,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    "hardness": {
+      "base_value": 0.5412062915152275,
+      "inputs": {
+        "pressure": []
+      }
+    },
+    "dabs_per_actual_radius": {
+      "base_value": 5.2631578947368425,
+      "inputs": {
+        "pressure": []
+      }
+    },
+    "smudge": {
+      "base_value": 0,
+      "inputs": {
+        "pressure": []
+      }
+    }
+  },
+  "description": "Oil Filbert"
+}

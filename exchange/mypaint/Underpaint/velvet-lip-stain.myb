@@ -1,0 +1,77 @@
+{
+  "version": 3,
+  "settings": {
+    "radius_logarithmic": {
+      "base_value": 3.8501476017100584,
+      "inputs": {
+        "pressure": [
+          [
+            0,
+            -0.693147180559945
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    "opaque": {
+      "base_value": 0.34650000000000003,
+      "inputs": {
+        "pressure": [
+          [
+            0,
+            -0.29799000000000003
+          ],
+          [
+            0.5,
+            -0.18018000000000003
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    "opaque_multiply": {
+      "base_value": 0,
+      "inputs": {
+        "pressure": [
+          [
+            0,
+            0
+          ],
+          [
+            0.05,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    "hardness": {
+      "base_value": 0.5685770432371023,
+      "inputs": {
+        "pressure": []
+      }
+    },
+    "dabs_per_actual_radius": {
+      "base_value": 1.7857142857142856,
+      "inputs": {
+        "pressure": []
+      }
+    },
+    "smudge": {
+      "base_value": 0,
+      "inputs": {
+        "pressure": []
+      }
+    }
+  },
+  "description": "Velvet Lip Stain"
+}

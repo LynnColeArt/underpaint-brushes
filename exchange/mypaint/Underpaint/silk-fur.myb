@@ -1,0 +1,81 @@
+{
+  "version": 3,
+  "settings": {
+    "radius_logarithmic": {
+      "base_value": 3.367295829986474,
+      "inputs": {
+        "pressure": [
+          [
+            0,
+            -1.660731206821651
+          ],
+          [
+            0.5,
+            -0.6348782724359694
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    "opaque": {
+      "base_value": 0.6512,
+      "inputs": {
+        "pressure": [
+          [
+            0,
+            -0.6251519999999999
+          ],
+          [
+            0.5,
+            -0.273504
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    "opaque_multiply": {
+      "base_value": 0,
+      "inputs": {
+        "pressure": [
+          [
+            0,
+            0
+          ],
+          [
+            0.05,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    "hardness": {
+      "base_value": 0.18759556873147137,
+      "inputs": {
+        "pressure": []
+      }
+    },
+    "dabs_per_actual_radius": {
+      "base_value": 2.0833333333333335,
+      "inputs": {
+        "pressure": []
+      }
+    },
+    "smudge": {
+      "base_value": 0,
+      "inputs": {
+        "pressure": []
+      }
+    }
+  },
+  "description": "Silk Fur"
+}

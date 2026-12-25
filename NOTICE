@@ -1,0 +1,18 @@
+Underpaint Brushes 1.1
+LynnColeArt
+https://github.com/LynnColeArt/underpaint-brushes
+
+The MIT License in LICENSE covers the original work in this repository,
+including the build scripts, documentation, Ink Pearl, Reed Rake, Tidal Wash,
+Round Ink, Soft Round and Square Stamp.
+
+The 39 other presets use existing masks under the Apache License 2.0.
+The original notices and license texts are included in credits/. Each of
+these presets has been adapted into an editable Underpaint master and
+converted into additional brush formats. Preserve the applicable source
+notices and licenses when redistributing the resources.
+
+Makeup Atelier supplies Foundation Sponge through Soft Focus Blender.
+Dry Bristle supplies Flat Stamp, Dry Brush and Scumble.
+Studio Media supplies Gouache Flat through Pumice Ridge.
+See recipes.json for the exact assignment of each preset.

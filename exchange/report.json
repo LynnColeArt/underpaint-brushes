@@ -1,0 +1,1374 @@
+[
+  {
+    "file": "krita/Underpaint.bundle",
+    "presets": 45,
+    "masks": 51,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "abr/Underpaint.abr",
+    "presets": 51,
+    "masks": 51,
+    "exact_masks": true,
+    "fidelity": "Sampled 8-bit tips. Export uses ABR v2 with separate samples for pipe cells. No computed brushes, texture or dynamics."
+  },
+  {
+    "file": "krita/presets/ink-pearl.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/ink-pearl.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/ink-pearl.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/ink-pearl.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/reed-rake.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/reed-rake.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/reed-rake.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/reed-rake.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/tidal-wash.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/tidal-wash.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/tidal-wash.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/tidal-wash.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/foundation-sponge.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/foundation-sponge.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/foundation-sponge.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/foundation-sponge.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/powder-veil.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/powder-veil.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/powder-veil.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/powder-veil.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/eyeshadow-feather.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/eyeshadow-feather.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/eyeshadow-feather.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/eyeshadow-feather.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/mica-dust.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/mica-dust.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/mica-dust.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/mica-dust.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/wing-liner.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/wing-liner.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/wing-liner.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/wing-liner.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/petal-blush.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/petal-blush.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/petal-blush.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/petal-blush.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/sun-freckles.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/sun-freckles.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/sun-freckles.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/sun-freckles.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/velvet-lip-stain.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/velvet-lip-stain.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/velvet-lip-stain.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/velvet-lip-stain.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/cheek-contour.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/cheek-contour.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/cheek-contour.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/cheek-contour.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/detail-contour.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/detail-contour.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/detail-contour.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/detail-contour.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/soft-focus-blender.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/soft-focus-blender.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/soft-focus-blender.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/soft-focus-blender.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/flat-stamp.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/flat-stamp.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/flat-stamp.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/flat-stamp.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/dry-brush.kpp",
+    "presets": 1,
+    "masks": 4,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/dry-brush.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/pipes/dry-brush.gih",
+    "presets": 1,
+    "masks": 4,
+    "exact_masks": true,
+    "fidelity": "Mask sequence and spacing. Incremental playback on export. Color, dynamics and pipe selection rules are not retained."
+  },
+  {
+    "file": "gimp/brushes/dry-brush-1.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/dry-brush-1.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "gimp/brushes/dry-brush-2.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/dry-brush-2.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "gimp/brushes/dry-brush-3.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/dry-brush-3.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "gimp/brushes/dry-brush-4.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/dry-brush-4.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/scumble.kpp",
+    "presets": 1,
+    "masks": 4,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/scumble.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/pipes/scumble.gih",
+    "presets": 1,
+    "masks": 4,
+    "exact_masks": true,
+    "fidelity": "Mask sequence and spacing. Incremental playback on export. Color, dynamics and pipe selection rules are not retained."
+  },
+  {
+    "file": "gimp/brushes/scumble-1.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/scumble-1.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "gimp/brushes/scumble-2.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/scumble-2.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "gimp/brushes/scumble-3.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/scumble-3.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "gimp/brushes/scumble-4.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/scumble-4.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/round-ink.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/round-ink.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/round-ink.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/round-ink.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/soft-round.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/soft-round.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/soft-round.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/soft-round.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/square-stamp.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/square-stamp.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/square-stamp.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/square-stamp.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/gouache-flat.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/gouache-flat.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/gouache-flat.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/gouache-flat.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/oil-filbert.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/oil-filbert.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/oil-filbert.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/oil-filbert.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/watercolor-bloom.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/watercolor-bloom.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/watercolor-bloom.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/watercolor-bloom.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/charcoal-block.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/charcoal-block.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/charcoal-block.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/charcoal-block.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/graphite-grain.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/graphite-grain.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/graphite-grain.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/graphite-grain.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/sumi-pool.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/sumi-pool.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/sumi-pool.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/sumi-pool.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/split-nib.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/split-nib.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/split-nib.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/split-nib.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/dry-script.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/dry-script.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/dry-script.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/dry-script.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/scratch-pen.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/scratch-pen.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/scratch-pen.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/scratch-pen.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/broad-italic.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/broad-italic.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/broad-italic.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/broad-italic.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/plume.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/plume.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/plume.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/plume.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/leaf-cluster.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/leaf-cluster.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/leaf-cluster.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/leaf-cluster.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/silk-fur.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/silk-fur.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/silk-fur.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/silk-fur.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/bark-fissure.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/bark-fissure.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/bark-fissure.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/bark-fissure.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/mineral-grit.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/mineral-grit.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/mineral-grit.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/mineral-grit.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/morning-mist.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/morning-mist.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/morning-mist.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/morning-mist.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/sea-spray.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/sea-spray.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/sea-spray.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/sea-spray.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/pollen-drift.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/pollen-drift.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/pollen-drift.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/pollen-drift.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/luminous-dust.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/luminous-dust.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/luminous-dust.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/luminous-dust.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/bokeh-air.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/bokeh-air.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/bokeh-air.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/bokeh-air.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/relief-knife.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/relief-knife.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/relief-knife.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/relief-knife.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/relief-clay.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/relief-clay.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/relief-clay.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/relief-clay.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/relief-chisel.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/relief-chisel.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/relief-chisel.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/relief-chisel.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/relief-hollow.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/relief-hollow.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/relief-hollow.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/relief-hollow.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/relief-pumice.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "mypaint/Underpaint/relief-pumice.myb",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": false,
+    "fidelity": "MyPaint v3 procedural approximation. Basic size, pressure, opacity, smudge and spacing only. No bitmap shape, pipe or depth."
+  },
+  {
+    "file": "gimp/brushes/relief-pumice.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/relief-pumice.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  }
+]

@@ -52,7 +52,8 @@ function open() {
 
 const native = new Set(["studio", "procedural"]);
 const original =
-  "LynnColeArt • Underpaint Studio\nInk Pearl, Reed Rake, Tidal Wash, Round Ink, Soft Round and Square Stamp.\nNo separate open license has been specified for these six presets.\n";
+  "LynnColeArt • Underpaint Studio\nInk Pearl, Reed Rake, Tidal Wash, Round Ink, Soft Round and Square Stamp.\nThese six presets are available under the MIT License.\n\n" +
+  text("LICENSE");
 
 function pack(id, items) {
   const dir = join(temp, id);
@@ -193,6 +194,7 @@ try {
   const items = await build();
   const singles = items.map((item) => [pack(item.preset.id, [item]), [item]]);
   const all = pack(collection, items);
+  await exchange(all, singles, items);
   await test(singles, "individual");
   await test([[all, items]], "collection");
   for (const {
@@ -207,4 +209,100 @@ try {
   write(collection + ".brushpack", read(all));
 } finally {
   rmSync(temp, { recursive: true, force: true });
+}
+
+// Use Underpaint's native codecs for every interchange file. Reimport every
+// output before publishing it, including the samples in each library.
+async function exchange(all, singles, items) {
+  process.env.XDG_DATA_HOME = join(temp, "empty");
+  const { call, close } = open();
+  let serial = 0;
+  const results = [];
+  async function convert(source, relative, expected, tip) {
+    const path = join(temp, "exchange", relative);
+    mkdirSync(join(path, ".."), { recursive: true });
+    const report = await call("brush_exchange", {
+      source,
+      path,
+      ...(tip === undefined ? {} : { tip }),
+    });
+    const back = join(temp, "check-" + serial++ + ".brushpack");
+    const input = await call("brush_exchange", { source: path, path: back });
+    const manifest = JSON.parse(
+      execFileSync("unzip", ["-p", back, "manifest.json"]),
+    );
+    const actual = manifest.presets.flatMap((p) =>
+      p.tips.map((t) => manifest.files[t].sha256),
+    );
+    const procedural = relative.endsWith(".myb");
+    const masks = expected.flatMap((item) =>
+      tip === undefined ? item.masks : [item.masks[tip]],
+    );
+    if (procedural) assert.equal(actual.length, 1);
+    else assert.deepEqual(actual, masks.map(sha), relative);
+    if (relative.endsWith(".bundle") || relative.endsWith(".kpp")) {
+      assert.equal(manifest.presets.length, expected.length);
+      for (const [i, p] of manifest.presets.entries()) {
+        const ref = expected[i].preset;
+        for (const key of [
+          "size",
+          "opacity",
+          "flow",
+          "rotation",
+          "spacing",
+          "pressure_size",
+          "pressure_opacity",
+          "smudge",
+        ])
+          assert.deepEqual(
+            p[key],
+            ref[key],
+            relative + " " + ref.id + " " + key,
+          );
+        if (ref.pressure_opacity_curve?.length)
+          assert.deepEqual(
+            p.pressure_opacity_curve,
+            ref.pressure_opacity_curve,
+          );
+      }
+    }
+    results.push({
+      file: relative,
+      presets: input.items.length,
+      masks: actual.length,
+      exact_masks: !procedural,
+      fidelity: report.output_note,
+    });
+  }
+  try {
+    await convert(all, "krita/Underpaint.bundle", items);
+    await convert(all, "abr/Underpaint.abr", items);
+    const names = [];
+    for (const [pack, [item]] of singles) {
+      const id = item.preset.id;
+      await convert(pack, "krita/presets/" + id + ".kpp", [item]);
+      await convert(pack, "mypaint/Underpaint/" + id + ".myb", [item]);
+      names.push("Underpaint/" + id);
+      if (item.masks.length > 1)
+        await convert(pack, "gimp/pipes/" + id + ".gih", [item]);
+      for (const i of item.masks.keys()) {
+        const stem = id + (item.masks.length > 1 ? "-" + (i + 1) : "");
+        await convert(pack, "gimp/brushes/" + stem + ".gbr", [item], i);
+        await convert(pack, "png/" + stem + ".png", [item], i);
+      }
+    }
+    for (const r of results) {
+      const target = join("exchange", r.file);
+      mkdirSync(join(target, ".."), { recursive: true });
+      write(target, read(join(temp, target)));
+    }
+    write(
+      "exchange/mypaint/order.conf",
+      "Group: Underpaint\n" + names.join("\n") + "\n",
+    );
+    write("exchange/report.json", JSON.stringify(results, null, 2) + "\n");
+    console.log(results.length, "interchange files verified");
+  } finally {
+    close();
+  }
 }
