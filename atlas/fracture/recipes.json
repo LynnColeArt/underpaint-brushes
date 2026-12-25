@@ -1,0 +1,255 @@
+[
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "fulgurite",
+      "name": "Fulgurite",
+      "size": 124,
+      "spacing": 0.68,
+      "rotation": "drawingangle",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "color": "#a9e6ff"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "impact",
+      "name": "Impact",
+      "size": 124,
+      "spacing": 0.95,
+      "rotation": "fuzzy",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1,
+        2,
+        3
+      ]
+    },
+    "color": "#ffd3b0"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "obsidian",
+      "name": "Obsidian",
+      "size": 124,
+      "spacing": 0.46,
+      "rotation": "fuzzy",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "color": "#d9a4ff"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "fault-line",
+      "name": "Fault Line",
+      "size": 124,
+      "spacing": 0.54,
+      "rotation": "drawingangle",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "color": "#ff9c78"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "snow-alchemy",
+      "name": "Snow Alchemy",
+      "size": 124,
+      "spacing": 0.98,
+      "rotation": "fuzzy",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1,
+        2,
+        3
+      ]
+    },
+    "color": "#9adaff"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "scree",
+      "name": "Scree",
+      "size": 124,
+      "spacing": 0.38,
+      "rotation": "drawingangle",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1,
+        2,
+        3
+      ]
+    },
+    "color": "#ffd395"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "geode",
+      "name": "Geode",
+      "size": 124,
+      "spacing": 0.78,
+      "rotation": "fuzzy",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1,
+        2,
+        3
+      ]
+    },
+    "color": "#baf5c2"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "aftershock",
+      "name": "Aftershock",
+      "size": 124,
+      "spacing": 0.56,
+      "rotation": "drawingangle",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "color": "#ff8cba"
+  }
+]

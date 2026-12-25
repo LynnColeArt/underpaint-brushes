@@ -1,0 +1,338 @@
+[
+  {
+    "file": "krita/Cartographer.bundle",
+    "presets": 8,
+    "masks": 17,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "abr/Cartographer.abr",
+    "presets": 17,
+    "masks": 17,
+    "exact_masks": true,
+    "fidelity": "Sampled 8-bit tips. Export uses ABR v2 with separate samples for pipe cells. No computed brushes, texture or dynamics."
+  },
+  {
+    "file": "krita/presets/high-pass.kpp",
+    "presets": 1,
+    "masks": 4,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "gimp/pipes/high-pass.gih",
+    "presets": 1,
+    "masks": 4,
+    "exact_masks": true,
+    "fidelity": "Mask sequence and spacing. Incremental playback on export. Color, dynamics and pipe selection rules are not retained."
+  },
+  {
+    "file": "gimp/brushes/high-pass-1.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/high-pass-1.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "gimp/brushes/high-pass-2.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/high-pass-2.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "gimp/brushes/high-pass-3.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/high-pass-3.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "gimp/brushes/high-pass-4.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/high-pass-4.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/black-forest.kpp",
+    "presets": 1,
+    "masks": 3,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "gimp/pipes/black-forest.gih",
+    "presets": 1,
+    "masks": 3,
+    "exact_masks": true,
+    "fidelity": "Mask sequence and spacing. Incremental playback on export. Color, dynamics and pipe selection rules are not retained."
+  },
+  {
+    "file": "gimp/brushes/black-forest-1.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/black-forest-1.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "gimp/brushes/black-forest-2.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/black-forest-2.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "gimp/brushes/black-forest-3.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/black-forest-3.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/wind-rose.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "gimp/brushes/wind-rose.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/wind-rose.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/soundings.kpp",
+    "presets": 1,
+    "masks": 4,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "gimp/pipes/soundings.gih",
+    "presets": 1,
+    "masks": 4,
+    "exact_masks": true,
+    "fidelity": "Mask sequence and spacing. Incremental playback on export. Color, dynamics and pipe selection rules are not retained."
+  },
+  {
+    "file": "gimp/brushes/soundings-1.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/soundings-1.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "gimp/brushes/soundings-2.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/soundings-2.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "gimp/brushes/soundings-3.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/soundings-3.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "gimp/brushes/soundings-4.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/soundings-4.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/citadel.kpp",
+    "presets": 1,
+    "masks": 2,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "gimp/pipes/citadel.gih",
+    "presets": 1,
+    "masks": 2,
+    "exact_masks": true,
+    "fidelity": "Mask sequence and spacing. Incremental playback on export. Color, dynamics and pipe selection rules are not retained."
+  },
+  {
+    "file": "gimp/brushes/citadel-1.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/citadel-1.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "gimp/brushes/citadel-2.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/citadel-2.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/trade-winds.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "gimp/brushes/trade-winds.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/trade-winds.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/sea-serpent.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "gimp/brushes/sea-serpent.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/sea-serpent.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/pilgrim-road.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "gimp/brushes/pilgrim-road.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/pilgrim-road.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  }
+]

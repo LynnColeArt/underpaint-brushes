@@ -15,13 +15,18 @@ import { tmpdir } from "node:os";
 import { createHash } from "node:crypto";
 import assert from "node:assert/strict";
 const bin = process.env.UNDERPAINT_BIN || "underpaint";
-const expansion = process.argv[2] === "xenobloom";
-if (expansion) process.chdir("xenobloom");
+import { titles } from "./atlas/collections.mjs";
+const key = process.argv[2];
+const atlas = Object.hasOwn(titles, key);
+const expansion = atlas || key === "xenobloom";
+if (key && !expansion) throw Error("Unknown collection " + key);
+const title = atlas ? titles[key] : expansion ? "Xenobloom" : "Underpaint";
+if (expansion) process.chdir(atlas ? join("atlas", key) : key);
 const recipes = JSON.parse(read("recipes.json"));
 const temp = mkdtempSync(join(tmpdir(), "underpaint-brushes-"));
 const sha = (data) => createHash("sha256").update(data).digest("hex");
 const text = (file) => read(file, "utf8");
-const collection = expansion ? "xenobloom" : "underpaint-studio";
+const collection = expansion ? key : "underpaint-studio";
 process.env.XDG_DATA_HOME = join(temp, "empty");
 delete process.env.UNDERPAINT_RECORD_HISTORY;
 function open() {
@@ -53,11 +58,13 @@ function open() {
 }
 
 const native = new Set(["studio", "procedural"]);
-const original = expansion
-  ? "Xenobloom • LynnColeArt\nAll sixteen brushes are MIT licensed.\n\n" +
-    text("LICENSE")
-  : "LynnColeArt • Underpaint Studio\nInk Pearl, Reed Rake, Tidal Wash, Round Ink, Soft Round and Square Stamp.\nThese six presets are available under the MIT License.\n\n" +
-    text("LICENSE");
+const original = atlas
+  ? title + " • LynnColeArt\n" + text("../LICENSE")
+  : expansion
+    ? "Xenobloom • LynnColeArt\nAll sixteen brushes are MIT licensed.\n\n" +
+      text("LICENSE")
+    : "LynnColeArt • Underpaint Studio\nInk Pearl, Reed Rake, Tidal Wash, Round Ink, Soft Round and Square Stamp.\nThese six presets are available under the MIT License.\n\n" +
+      text("LICENSE");
 
 function pack(id, items) {
   const dir = join(temp, id);
@@ -156,7 +163,7 @@ async function build() {
   }
   assert.equal(
     new Set(items.map((i) => i.preset.id)).size,
-    expansion ? 16 : 45,
+    atlas ? 8 : expansion ? 16 : 45,
   );
   return items;
 }
@@ -282,16 +289,8 @@ async function exchange(all, singles, items) {
     });
   }
   try {
-    await convert(
-      all,
-      expansion ? "krita/Xenobloom.bundle" : "krita/Underpaint.bundle",
-      items,
-    );
-    await convert(
-      all,
-      expansion ? "abr/Xenobloom.abr" : "abr/Underpaint.abr",
-      items,
-    );
+    await convert(all, "krita/" + title.replaceAll(" ", "") + ".bundle", items);
+    await convert(all, "abr/" + title.replaceAll(" ", "") + ".abr", items);
     const names = [];
     for (const [pack, [item]] of singles) {
       const id = item.preset.id;

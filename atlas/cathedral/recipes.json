@@ -1,0 +1,234 @@
+[
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "lancet",
+      "name": "Lancet",
+      "size": 124,
+      "spacing": 0.48,
+      "rotation": "fixed",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1
+      ]
+    },
+    "color": "#ffc973"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "cloister",
+      "name": "Cloister",
+      "size": 124,
+      "spacing": 0.57,
+      "rotation": "drawingangle",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1
+      ]
+    },
+    "color": "#a0eee1"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "rose-window",
+      "name": "Rose Window",
+      "size": 124,
+      "spacing": 1,
+      "rotation": "drawingangle",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1
+      ]
+    },
+    "color": "#f990aa"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "vespers",
+      "name": "Vespers",
+      "size": 124,
+      "spacing": 0.48,
+      "rotation": "drawingangle",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1
+      ]
+    },
+    "color": "#95d0ff"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "wrought-iron",
+      "name": "Wrought Iron",
+      "size": 124,
+      "spacing": 0.63,
+      "rotation": "drawingangle",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1
+      ]
+    },
+    "color": "#f9c4a3"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "illuminator",
+      "name": "Illuminator",
+      "size": 124,
+      "spacing": 0.56,
+      "rotation": "drawingangle",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1
+      ]
+    },
+    "color": "#d2e483"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "reliquary",
+      "name": "Reliquary",
+      "size": 124,
+      "spacing": 0.99,
+      "rotation": "drawingangle",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1
+      ]
+    },
+    "color": "#c3acff"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "fleur-royale",
+      "name": "Fleur Royale",
+      "size": 124,
+      "spacing": 0.72,
+      "rotation": "fixed",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1
+      ]
+    },
+    "color": "#ffd683"
+  }
+]

@@ -1,0 +1,443 @@
+[
+  {
+    "file": "krita/Witchcraft.bundle",
+    "presets": 8,
+    "masks": 24,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "abr/Witchcraft.abr",
+    "presets": 24,
+    "masks": 24,
+    "exact_masks": true,
+    "fidelity": "Sampled 8-bit tips. Export uses ABR v2 with separate samples for pipe cells. No computed brushes, texture or dynamics."
+  },
+  {
+    "file": "krita/presets/familiar.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "gimp/brushes/familiar.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/familiar.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/foxfire.kpp",
+    "presets": 1,
+    "masks": 4,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "gimp/pipes/foxfire.gih",
+    "presets": 1,
+    "masks": 4,
+    "exact_masks": true,
+    "fidelity": "Mask sequence and spacing. Incremental playback on export. Color, dynamics and pipe selection rules are not retained."
+  },
+  {
+    "file": "gimp/brushes/foxfire-1.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/foxfire-1.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "gimp/brushes/foxfire-2.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/foxfire-2.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "gimp/brushes/foxfire-3.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/foxfire-3.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "gimp/brushes/foxfire-4.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/foxfire-4.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/binding-seal.kpp",
+    "presets": 1,
+    "masks": 3,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "gimp/pipes/binding-seal.gih",
+    "presets": 1,
+    "masks": 3,
+    "exact_masks": true,
+    "fidelity": "Mask sequence and spacing. Incremental playback on export. Color, dynamics and pipe selection rules are not retained."
+  },
+  {
+    "file": "gimp/brushes/binding-seal-1.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/binding-seal-1.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "gimp/brushes/binding-seal-2.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/binding-seal-2.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "gimp/brushes/binding-seal-3.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/binding-seal-3.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/divination.kpp",
+    "presets": 1,
+    "masks": 6,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "gimp/pipes/divination.gih",
+    "presets": 1,
+    "masks": 6,
+    "exact_masks": true,
+    "fidelity": "Mask sequence and spacing. Incremental playback on export. Color, dynamics and pipe selection rules are not retained."
+  },
+  {
+    "file": "gimp/brushes/divination-1.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/divination-1.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "gimp/brushes/divination-2.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/divination-2.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "gimp/brushes/divination-3.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/divination-3.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "gimp/brushes/divination-4.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/divination-4.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "gimp/brushes/divination-5.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/divination-5.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "gimp/brushes/divination-6.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/divination-6.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/lunar-thread.kpp",
+    "presets": 1,
+    "masks": 5,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "gimp/pipes/lunar-thread.gih",
+    "presets": 1,
+    "masks": 5,
+    "exact_masks": true,
+    "fidelity": "Mask sequence and spacing. Incremental playback on export. Color, dynamics and pipe selection rules are not retained."
+  },
+  {
+    "file": "gimp/brushes/lunar-thread-1.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/lunar-thread-1.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "gimp/brushes/lunar-thread-2.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/lunar-thread-2.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "gimp/brushes/lunar-thread-3.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/lunar-thread-3.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "gimp/brushes/lunar-thread-4.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/lunar-thread-4.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "gimp/brushes/lunar-thread-5.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/lunar-thread-5.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/incense.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "gimp/brushes/incense.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/incense.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/briar-spell.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "gimp/brushes/briar-spell.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/briar-spell.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/willow-wisp.kpp",
+    "presets": 1,
+    "masks": 3,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "gimp/pipes/willow-wisp.gih",
+    "presets": 1,
+    "masks": 3,
+    "exact_masks": true,
+    "fidelity": "Mask sequence and spacing. Incremental playback on export. Color, dynamics and pipe selection rules are not retained."
+  },
+  {
+    "file": "gimp/brushes/willow-wisp-1.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/willow-wisp-1.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "gimp/brushes/willow-wisp-2.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/willow-wisp-2.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "gimp/brushes/willow-wisp-3.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/willow-wisp-3.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  }
+]

@@ -1,0 +1,240 @@
+[
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "firebird",
+      "name": "Firebird",
+      "size": 124,
+      "spacing": 0.63,
+      "rotation": "drawingangle",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1,
+        2,
+        3
+      ]
+    },
+    "color": "#ffa370"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "basilisk",
+      "name": "Basilisk",
+      "size": 124,
+      "spacing": 0.22,
+      "rotation": "drawingangle",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1
+      ]
+    },
+    "color": "#76e3c4"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "kraken",
+      "name": "Kraken",
+      "size": 124,
+      "spacing": 0.27,
+      "rotation": "drawingangle",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1
+      ]
+    },
+    "color": "#f495bf"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "winter-pelt",
+      "name": "Winter Pelt",
+      "size": 110,
+      "spacing": 0.15,
+      "rotation": "drawingangle",
+      "flow": 0.8,
+      "pressure_size": [
+        [
+          0,
+          0.04
+        ],
+        [
+          0.5,
+          0.5811999999999999
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1,
+        2,
+        3
+      ]
+    },
+    "color": "#cee8ff"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "cicada-glass",
+      "name": "Cicada Glass",
+      "size": 124,
+      "spacing": 0.85,
+      "rotation": "drawingangle",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1
+      ]
+    },
+    "color": "#a4f6ef"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "ossuary",
+      "name": "Ossuary",
+      "size": 124,
+      "spacing": 0.36,
+      "rotation": "drawingangle",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1
+      ]
+    },
+    "color": "#ffe4ac"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "night-prowler",
+      "name": "Night Prowler",
+      "size": 124,
+      "spacing": 0.86,
+      "rotation": "drawingangle",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1
+      ]
+    },
+    "color": "#fab978"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "abyssal-crown",
+      "name": "Abyssal Crown",
+      "size": 124,
+      "spacing": 0.77,
+      "rotation": "fuzzy",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1,
+        2,
+        3
+      ]
+    },
+    "color": "#b5a3ff"
+  }
+]

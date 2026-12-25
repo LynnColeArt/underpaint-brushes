@@ -1,0 +1,247 @@
+[
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "light-trap",
+      "name": "Light Trap",
+      "size": 124,
+      "spacing": 1,
+      "rotation": "fixed",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1
+      ]
+    },
+    "color": "#ffb470"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "solar-wind",
+      "name": "Solar Wind",
+      "size": 123,
+      "spacing": 0.14,
+      "rotation": "drawingangle",
+      "flow": 0.45,
+      "pressure_size": [
+        [
+          0,
+          0.04
+        ],
+        [
+          0.5,
+          0.5811999999999999
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1,
+        2,
+        3
+      ]
+    },
+    "color": "#ffa18d"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "andromeda",
+      "name": "Andromeda",
+      "size": 124,
+      "spacing": 0.94,
+      "rotation": "fuzzy",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1,
+        2,
+        3
+      ]
+    },
+    "color": "#bbacff"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "ion-wake",
+      "name": "Ion Wake",
+      "size": 124,
+      "spacing": 0.39,
+      "rotation": "drawingangle",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1,
+        2,
+        3
+      ]
+    },
+    "color": "#87ecff"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "gravity-well",
+      "name": "Gravity Well",
+      "size": 126,
+      "spacing": 0.095,
+      "rotation": "drawingangle",
+      "flow": 0.47,
+      "pressure_size": [
+        [
+          0,
+          0.03
+        ],
+        [
+          0.5,
+          0.5783999999999999
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1
+      ]
+    },
+    "color": "#ffdb91"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "red-giant",
+      "name": "Red Giant",
+      "size": 124,
+      "spacing": 0.76,
+      "rotation": "fuzzy",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1,
+        2,
+        3
+      ]
+    },
+    "color": "#ffa6b6"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "orbital-debris",
+      "name": "Orbital Debris",
+      "size": 124,
+      "spacing": 0.86,
+      "rotation": "fuzzy",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1,
+        2,
+        3
+      ]
+    },
+    "color": "#9cd3ff"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "star-nursery",
+      "name": "Star Nursery",
+      "size": 124,
+      "spacing": 0.56,
+      "rotation": "fuzzy",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "color": "#f7efce"
+  }
+]

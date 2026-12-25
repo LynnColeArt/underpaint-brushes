@@ -1,0 +1,247 @@
+[
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "hyphae",
+      "name": "Hyphae",
+      "size": 124,
+      "spacing": 0.4,
+      "rotation": "drawingangle",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "color": "#e5ef9c"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "chanterelle",
+      "name": "Chanterelle",
+      "size": 124,
+      "spacing": 0.73,
+      "rotation": "fixed",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1,
+        2,
+        3
+      ]
+    },
+    "color": "#ffad62"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "spore-print",
+      "name": "Spore Print",
+      "size": 124,
+      "spacing": 0.82,
+      "rotation": "fuzzy",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1,
+        2
+      ]
+    },
+    "color": "#ffc9b0"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "petri-dish",
+      "name": "Petri Dish",
+      "size": 124,
+      "spacing": 0.49,
+      "rotation": "fuzzy",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "color": "#87e1bd"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "cordyceps",
+      "name": "Cordyceps",
+      "size": 124,
+      "spacing": 0.61,
+      "rotation": "drawingangle",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1,
+        2,
+        3
+      ]
+    },
+    "color": "#ff8e86"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "phloem",
+      "name": "Phloem",
+      "size": 124,
+      "spacing": 0.62,
+      "rotation": "drawingangle",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1
+      ]
+    },
+    "color": "#d2ea87"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "lichen",
+      "name": "Lichen",
+      "size": 124,
+      "spacing": 0.38,
+      "rotation": "fuzzy",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1,
+        2,
+        3
+      ]
+    },
+    "color": "#a1dfff"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "fairy-ring",
+      "name": "Fairy Ring",
+      "size": 124,
+      "spacing": 0.91,
+      "rotation": "fuzzy",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1
+      ]
+    },
+    "color": "#fbb8ed"
+  }
+]

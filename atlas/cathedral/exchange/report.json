@@ -1,0 +1,184 @@
+[
+  {
+    "file": "krita/Cathedral.bundle",
+    "presets": 8,
+    "masks": 8,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "abr/Cathedral.abr",
+    "presets": 8,
+    "masks": 8,
+    "exact_masks": true,
+    "fidelity": "Sampled 8-bit tips. Export uses ABR v2 with separate samples for pipe cells. No computed brushes, texture or dynamics."
+  },
+  {
+    "file": "krita/presets/lancet.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "gimp/brushes/lancet.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/lancet.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/cloister.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "gimp/brushes/cloister.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/cloister.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/rose-window.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "gimp/brushes/rose-window.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/rose-window.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/vespers.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "gimp/brushes/vespers.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/vespers.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/wrought-iron.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "gimp/brushes/wrought-iron.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/wrought-iron.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/illuminator.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "gimp/brushes/illuminator.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/illuminator.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/reliquary.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "gimp/brushes/reliquary.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/reliquary.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  },
+  {
+    "file": "krita/presets/fleur-royale.kpp",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Krita pixel and smudge subset. Pressure anchors and rotation translate. Generated shapes, smudge and interpolation approximate. Other sensors, textures and depth are not reproduced."
+  },
+  {
+    "file": "gimp/brushes/fleur-royale.gbr",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single coverage mask and spacing. Color and dynamics are not retained."
+  },
+  {
+    "file": "png/fleur-royale.png",
+    "presets": 1,
+    "masks": 1,
+    "exact_masks": true,
+    "fidelity": "Single mask, black marks on white. No dynamics."
+  }
+]

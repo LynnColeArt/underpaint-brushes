@@ -1,0 +1,243 @@
+[
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "high-pass",
+      "name": "High Pass",
+      "size": 124,
+      "spacing": 0.69,
+      "rotation": "fixed",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "color": "#ffe4b1"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "black-forest",
+      "name": "Black Forest",
+      "size": 124,
+      "spacing": 0.42,
+      "rotation": "fixed",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1,
+        2,
+        3
+      ]
+    },
+    "color": "#a5edab"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "wind-rose",
+      "name": "Wind Rose",
+      "size": 124,
+      "spacing": 1.07,
+      "rotation": "fixed",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1
+      ]
+    },
+    "color": "#ffc172"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "soundings",
+      "name": "Soundings",
+      "size": 124,
+      "spacing": 0.69,
+      "rotation": "drawingangle",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "color": "#8cdfef"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "citadel",
+      "name": "Citadel",
+      "size": 124,
+      "spacing": 0.95,
+      "rotation": "fixed",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1,
+        2
+      ]
+    },
+    "color": "#ffb590"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "trade-winds",
+      "name": "Trade Winds",
+      "size": 124,
+      "spacing": 0.64,
+      "rotation": "fixed",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1
+      ]
+    },
+    "color": "#bbdfff"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "sea-serpent",
+      "name": "Sea Serpent",
+      "size": 124,
+      "spacing": 0.61,
+      "rotation": "drawingangle",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1
+      ]
+    },
+    "color": "#85d7c3"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "pilgrim-road",
+      "name": "Pilgrim Road",
+      "size": 124,
+      "spacing": 0.36,
+      "rotation": "drawingangle",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1
+      ]
+    },
+    "color": "#ffc1ce"
+  }
+]

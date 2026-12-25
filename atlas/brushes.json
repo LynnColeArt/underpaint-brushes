@@ -1,0 +1,450 @@
+[
+  {
+    "collection": "Bestiary",
+    "name": "Firebird",
+    "brush_id": "dc7d10b4bff7ed30-firebird",
+    "diameter": 124,
+    "cells": 3
+  },
+  {
+    "collection": "Bestiary",
+    "name": "Basilisk",
+    "brush_id": "dc7d10b4bff7ed30-basilisk",
+    "diameter": 124,
+    "cells": 1
+  },
+  {
+    "collection": "Bestiary",
+    "name": "Kraken",
+    "brush_id": "dc7d10b4bff7ed30-kraken",
+    "diameter": 124,
+    "cells": 1
+  },
+  {
+    "collection": "Bestiary",
+    "name": "Winter Pelt",
+    "brush_id": "dc7d10b4bff7ed30-winter-pelt",
+    "diameter": 110,
+    "cells": 3
+  },
+  {
+    "collection": "Bestiary",
+    "name": "Cicada Glass",
+    "brush_id": "dc7d10b4bff7ed30-cicada-glass",
+    "diameter": 124,
+    "cells": 1
+  },
+  {
+    "collection": "Bestiary",
+    "name": "Ossuary",
+    "brush_id": "dc7d10b4bff7ed30-ossuary",
+    "diameter": 124,
+    "cells": 1
+  },
+  {
+    "collection": "Bestiary",
+    "name": "Night Prowler",
+    "brush_id": "dc7d10b4bff7ed30-night-prowler",
+    "diameter": 124,
+    "cells": 1
+  },
+  {
+    "collection": "Bestiary",
+    "name": "Abyssal Crown",
+    "brush_id": "dc7d10b4bff7ed30-abyssal-crown",
+    "diameter": 124,
+    "cells": 3
+  },
+  {
+    "collection": "Cathedral",
+    "name": "Lancet",
+    "brush_id": "f8e3c77a835ebbbe-lancet",
+    "diameter": 124,
+    "cells": 1
+  },
+  {
+    "collection": "Cathedral",
+    "name": "Cloister",
+    "brush_id": "f8e3c77a835ebbbe-cloister",
+    "diameter": 124,
+    "cells": 1
+  },
+  {
+    "collection": "Cathedral",
+    "name": "Rose Window",
+    "brush_id": "f8e3c77a835ebbbe-rose-window",
+    "diameter": 124,
+    "cells": 1
+  },
+  {
+    "collection": "Cathedral",
+    "name": "Vespers",
+    "brush_id": "f8e3c77a835ebbbe-vespers",
+    "diameter": 124,
+    "cells": 1
+  },
+  {
+    "collection": "Cathedral",
+    "name": "Wrought Iron",
+    "brush_id": "f8e3c77a835ebbbe-wrought-iron",
+    "diameter": 124,
+    "cells": 1
+  },
+  {
+    "collection": "Cathedral",
+    "name": "Illuminator",
+    "brush_id": "f8e3c77a835ebbbe-illuminator",
+    "diameter": 124,
+    "cells": 1
+  },
+  {
+    "collection": "Cathedral",
+    "name": "Reliquary",
+    "brush_id": "f8e3c77a835ebbbe-reliquary",
+    "diameter": 124,
+    "cells": 1
+  },
+  {
+    "collection": "Cathedral",
+    "name": "Fleur Royale",
+    "brush_id": "f8e3c77a835ebbbe-fleur-royale",
+    "diameter": 124,
+    "cells": 1
+  },
+  {
+    "collection": "Event Horizon",
+    "name": "Light Trap",
+    "brush_id": "2fd9aad9ac15e963-light-trap",
+    "diameter": 124,
+    "cells": 1
+  },
+  {
+    "collection": "Event Horizon",
+    "name": "Solar Wind",
+    "brush_id": "2fd9aad9ac15e963-solar-wind",
+    "diameter": 123,
+    "cells": 3
+  },
+  {
+    "collection": "Event Horizon",
+    "name": "Andromeda",
+    "brush_id": "2fd9aad9ac15e963-andromeda",
+    "diameter": 124,
+    "cells": 3
+  },
+  {
+    "collection": "Event Horizon",
+    "name": "Ion Wake",
+    "brush_id": "2fd9aad9ac15e963-ion-wake",
+    "diameter": 124,
+    "cells": 3
+  },
+  {
+    "collection": "Event Horizon",
+    "name": "Gravity Well",
+    "brush_id": "2fd9aad9ac15e963-gravity-well",
+    "diameter": 126,
+    "cells": 1
+  },
+  {
+    "collection": "Event Horizon",
+    "name": "Red Giant",
+    "brush_id": "2fd9aad9ac15e963-red-giant",
+    "diameter": 124,
+    "cells": 3
+  },
+  {
+    "collection": "Event Horizon",
+    "name": "Orbital Debris",
+    "brush_id": "2fd9aad9ac15e963-orbital-debris",
+    "diameter": 124,
+    "cells": 3
+  },
+  {
+    "collection": "Event Horizon",
+    "name": "Star Nursery",
+    "brush_id": "2fd9aad9ac15e963-star-nursery",
+    "diameter": 124,
+    "cells": 4
+  },
+  {
+    "collection": "Mycelium",
+    "name": "Hyphae",
+    "brush_id": "daf2b61b8885a5a6-hyphae",
+    "diameter": 124,
+    "cells": 4
+  },
+  {
+    "collection": "Mycelium",
+    "name": "Chanterelle",
+    "brush_id": "daf2b61b8885a5a6-chanterelle",
+    "diameter": 124,
+    "cells": 3
+  },
+  {
+    "collection": "Mycelium",
+    "name": "Spore Print",
+    "brush_id": "daf2b61b8885a5a6-spore-print",
+    "diameter": 124,
+    "cells": 2
+  },
+  {
+    "collection": "Mycelium",
+    "name": "Petri Dish",
+    "brush_id": "daf2b61b8885a5a6-petri-dish",
+    "diameter": 124,
+    "cells": 4
+  },
+  {
+    "collection": "Mycelium",
+    "name": "Cordyceps",
+    "brush_id": "daf2b61b8885a5a6-cordyceps",
+    "diameter": 124,
+    "cells": 3
+  },
+  {
+    "collection": "Mycelium",
+    "name": "Phloem",
+    "brush_id": "daf2b61b8885a5a6-phloem",
+    "diameter": 124,
+    "cells": 1
+  },
+  {
+    "collection": "Mycelium",
+    "name": "Lichen",
+    "brush_id": "daf2b61b8885a5a6-lichen",
+    "diameter": 124,
+    "cells": 3
+  },
+  {
+    "collection": "Mycelium",
+    "name": "Fairy Ring",
+    "brush_id": "daf2b61b8885a5a6-fairy-ring",
+    "diameter": 124,
+    "cells": 1
+  },
+  {
+    "collection": "Machine Dreams",
+    "name": "Escapement",
+    "brush_id": "2db54c3168b22a19-escapement",
+    "diameter": 124,
+    "cells": 3
+  },
+  {
+    "collection": "Machine Dreams",
+    "name": "Motherboard",
+    "brush_id": "2db54c3168b22a19-motherboard",
+    "diameter": 124,
+    "cells": 1
+  },
+  {
+    "collection": "Machine Dreams",
+    "name": "Servo",
+    "brush_id": "2db54c3168b22a19-servo",
+    "diameter": 124,
+    "cells": 1
+  },
+  {
+    "collection": "Machine Dreams",
+    "name": "Patch Bay",
+    "brush_id": "2db54c3168b22a19-patch-bay",
+    "diameter": 124,
+    "cells": 1
+  },
+  {
+    "collection": "Machine Dreams",
+    "name": "Gyroscope",
+    "brush_id": "2db54c3168b22a19-gyroscope",
+    "diameter": 124,
+    "cells": 1
+  },
+  {
+    "collection": "Machine Dreams",
+    "name": "Turbine",
+    "brush_id": "2db54c3168b22a19-turbine",
+    "diameter": 124,
+    "cells": 1
+  },
+  {
+    "collection": "Machine Dreams",
+    "name": "Tesseract",
+    "brush_id": "2db54c3168b22a19-tesseract",
+    "diameter": 124,
+    "cells": 1
+  },
+  {
+    "collection": "Machine Dreams",
+    "name": "Braided Steel",
+    "brush_id": "2db54c3168b22a19-braided-steel",
+    "diameter": 124,
+    "cells": 1
+  },
+  {
+    "collection": "Witchcraft",
+    "name": "Familiar",
+    "brush_id": "ebaecd12d7689313-familiar",
+    "diameter": 124,
+    "cells": 1
+  },
+  {
+    "collection": "Witchcraft",
+    "name": "Foxfire",
+    "brush_id": "ebaecd12d7689313-foxfire",
+    "diameter": 135,
+    "cells": 4
+  },
+  {
+    "collection": "Witchcraft",
+    "name": "Binding Seal",
+    "brush_id": "ebaecd12d7689313-binding-seal",
+    "diameter": 124,
+    "cells": 3
+  },
+  {
+    "collection": "Witchcraft",
+    "name": "Divination",
+    "brush_id": "ebaecd12d7689313-divination",
+    "diameter": 124,
+    "cells": 6
+  },
+  {
+    "collection": "Witchcraft",
+    "name": "Lunar Thread",
+    "brush_id": "ebaecd12d7689313-lunar-thread",
+    "diameter": 124,
+    "cells": 5
+  },
+  {
+    "collection": "Witchcraft",
+    "name": "Incense",
+    "brush_id": "ebaecd12d7689313-incense",
+    "diameter": 127,
+    "cells": 1
+  },
+  {
+    "collection": "Witchcraft",
+    "name": "Briar Spell",
+    "brush_id": "ebaecd12d7689313-briar-spell",
+    "diameter": 124,
+    "cells": 1
+  },
+  {
+    "collection": "Witchcraft",
+    "name": "Willow Wisp",
+    "brush_id": "ebaecd12d7689313-willow-wisp",
+    "diameter": 124,
+    "cells": 3
+  },
+  {
+    "collection": "Cartographer",
+    "name": "High Pass",
+    "brush_id": "45d25e418bdbd06d-high-pass",
+    "diameter": 124,
+    "cells": 4
+  },
+  {
+    "collection": "Cartographer",
+    "name": "Black Forest",
+    "brush_id": "45d25e418bdbd06d-black-forest",
+    "diameter": 124,
+    "cells": 3
+  },
+  {
+    "collection": "Cartographer",
+    "name": "Wind Rose",
+    "brush_id": "45d25e418bdbd06d-wind-rose",
+    "diameter": 124,
+    "cells": 1
+  },
+  {
+    "collection": "Cartographer",
+    "name": "Soundings",
+    "brush_id": "45d25e418bdbd06d-soundings",
+    "diameter": 124,
+    "cells": 4
+  },
+  {
+    "collection": "Cartographer",
+    "name": "Citadel",
+    "brush_id": "45d25e418bdbd06d-citadel",
+    "diameter": 124,
+    "cells": 2
+  },
+  {
+    "collection": "Cartographer",
+    "name": "Trade Winds",
+    "brush_id": "45d25e418bdbd06d-trade-winds",
+    "diameter": 124,
+    "cells": 1
+  },
+  {
+    "collection": "Cartographer",
+    "name": "Sea Serpent",
+    "brush_id": "45d25e418bdbd06d-sea-serpent",
+    "diameter": 124,
+    "cells": 1
+  },
+  {
+    "collection": "Cartographer",
+    "name": "Pilgrim Road",
+    "brush_id": "45d25e418bdbd06d-pilgrim-road",
+    "diameter": 124,
+    "cells": 1
+  },
+  {
+    "collection": "Fracture",
+    "name": "Fulgurite",
+    "brush_id": "6ec097f916d0fbfc-fulgurite",
+    "diameter": 124,
+    "cells": 5
+  },
+  {
+    "collection": "Fracture",
+    "name": "Impact",
+    "brush_id": "6ec097f916d0fbfc-impact",
+    "diameter": 124,
+    "cells": 3
+  },
+  {
+    "collection": "Fracture",
+    "name": "Obsidian",
+    "brush_id": "6ec097f916d0fbfc-obsidian",
+    "diameter": 124,
+    "cells": 4
+  },
+  {
+    "collection": "Fracture",
+    "name": "Fault Line",
+    "brush_id": "6ec097f916d0fbfc-fault-line",
+    "diameter": 124,
+    "cells": 4
+  },
+  {
+    "collection": "Fracture",
+    "name": "Snow Alchemy",
+    "brush_id": "6ec097f916d0fbfc-snow-alchemy",
+    "diameter": 124,
+    "cells": 3
+  },
+  {
+    "collection": "Fracture",
+    "name": "Scree",
+    "brush_id": "6ec097f916d0fbfc-scree",
+    "diameter": 124,
+    "cells": 3
+  },
+  {
+    "collection": "Fracture",
+    "name": "Geode",
+    "brush_id": "6ec097f916d0fbfc-geode",
+    "diameter": 124,
+    "cells": 3
+  },
+  {
+    "collection": "Fracture",
+    "name": "Aftershock",
+    "brush_id": "6ec097f916d0fbfc-aftershock",
+    "diameter": 124,
+    "cells": 4
+  }
+]

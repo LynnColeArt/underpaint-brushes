@@ -1,0 +1,250 @@
+[
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "familiar",
+      "name": "Familiar",
+      "size": 124,
+      "spacing": 0.91,
+      "rotation": "fixed",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1
+      ]
+    },
+    "color": "#ffbf79"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "foxfire",
+      "name": "Foxfire",
+      "size": 135,
+      "spacing": 0.28,
+      "rotation": "drawingangle",
+      "flow": 0.63,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "color": "#8afcca"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "binding-seal",
+      "name": "Binding Seal",
+      "size": 124,
+      "spacing": 0.97,
+      "rotation": "fixed",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1,
+        2,
+        3
+      ]
+    },
+    "color": "#deb2ff"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "divination",
+      "name": "Divination",
+      "size": 124,
+      "spacing": 0.61,
+      "rotation": "fixed",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "color": "#a2ceff"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "lunar-thread",
+      "name": "Lunar Thread",
+      "size": 124,
+      "spacing": 0.7,
+      "rotation": "fixed",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "color": "#ffe392"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "incense",
+      "name": "Incense",
+      "size": 127,
+      "spacing": 0.095,
+      "rotation": "drawingangle",
+      "flow": 0.3,
+      "pressure_size": [
+        [
+          0,
+          0.06
+        ],
+        [
+          0.5,
+          0.5868
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1
+      ]
+    },
+    "color": "#d9baff"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "briar-spell",
+      "name": "Briar Spell",
+      "size": 124,
+      "spacing": 0.5,
+      "rotation": "drawingangle",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1
+      ]
+    },
+    "color": "#f08fba"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "willow-wisp",
+      "name": "Willow Wisp",
+      "size": 124,
+      "spacing": 0.81,
+      "rotation": "fuzzy",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1,
+        2,
+        3
+      ]
+    },
+    "color": "#93f4ff"
+  }
+]

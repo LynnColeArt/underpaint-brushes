@@ -3,15 +3,20 @@ import { createInterface } from "node:readline";
 import { mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
-export function studio(pack) {
+export function studio(pack, { profile = false } = {}) {
   const bin = process.env.UNDERPAINT_BIN || "underpaint";
-  const home = mkdtempSync(join(tmpdir(), "xenobloom-"));
+  if (profile && pack)
+    throw Error("Install separately before verifying the local profile");
+  const home = profile
+    ? null
+    : mkdtempSync(join(tmpdir(), "underpaint-studio-"));
   const env = {
     ...process.env,
-    XDG_DATA_HOME: home,
+    ...(profile ? {} : { XDG_DATA_HOME: home }),
     UNDERPAINT_RECORD_HISTORY: "0",
   };
-  if (pack) execFileSync(bin, ["--install-brush-pack", resolve(pack)], { env });
+  for (const path of [pack].flat().filter(Boolean))
+    execFileSync(bin, ["--install-brush-pack", resolve(path)], { env });
   const child = spawn(bin, ["mcp"], {
     env,
     stdio: ["pipe", "pipe", "inherit"],
@@ -58,7 +63,7 @@ export function studio(pack) {
     batch,
     close() {
       child.stdin.end();
-      rmSync(home, { recursive: true, force: true });
+      if (home) rmSync(home, { recursive: true, force: true });
     },
   };
 }

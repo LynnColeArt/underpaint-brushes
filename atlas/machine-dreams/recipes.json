@@ -1,0 +1,236 @@
+[
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "escapement",
+      "name": "Escapement",
+      "size": 124,
+      "spacing": 0.9,
+      "rotation": "drawingangle",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1,
+        2,
+        3
+      ]
+    },
+    "color": "#ffe5a2"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "motherboard",
+      "name": "Motherboard",
+      "size": 124,
+      "spacing": 0.62,
+      "rotation": "drawingangle",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1
+      ]
+    },
+    "color": "#8cebd5"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "servo",
+      "name": "Servo",
+      "size": 124,
+      "spacing": 0.64,
+      "rotation": "drawingangle",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1
+      ]
+    },
+    "color": "#ff946d"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "patch-bay",
+      "name": "Patch Bay",
+      "size": 124,
+      "spacing": 0.39,
+      "rotation": "drawingangle",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1
+      ]
+    },
+    "color": "#adcfff"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "gyroscope",
+      "name": "Gyroscope",
+      "size": 124,
+      "spacing": 0.72,
+      "rotation": "drawingangle",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1
+      ]
+    },
+    "color": "#f3b2e5"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "turbine",
+      "name": "Turbine",
+      "size": 124,
+      "spacing": 0.95,
+      "rotation": "drawingangle",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1
+      ]
+    },
+    "color": "#87d5f9"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "tesseract",
+      "name": "Tesseract",
+      "size": 124,
+      "spacing": 0.88,
+      "rotation": "drawingangle",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1
+      ]
+    },
+    "color": "#c8b6ff"
+  },
+  {
+    "source": "studio",
+    "recipe": {
+      "id": "braided-steel",
+      "name": "Braided Steel",
+      "size": 124,
+      "spacing": 0.13,
+      "rotation": "drawingangle",
+      "flow": 1,
+      "pressure_size": [
+        [
+          0,
+          0.18
+        ],
+        [
+          0.5,
+          0.6204
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tip_layers": [
+        1
+      ]
+    },
+    "color": "#f6c17d"
+  }
+]
