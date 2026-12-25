@@ -15,11 +15,13 @@ import { tmpdir } from "node:os";
 import { createHash } from "node:crypto";
 import assert from "node:assert/strict";
 const bin = process.env.UNDERPAINT_BIN || "underpaint";
+const expansion = process.argv[2] === "xenobloom";
+if (expansion) process.chdir("xenobloom");
 const recipes = JSON.parse(read("recipes.json"));
 const temp = mkdtempSync(join(tmpdir(), "underpaint-brushes-"));
 const sha = (data) => createHash("sha256").update(data).digest("hex");
 const text = (file) => read(file, "utf8");
-const collection = "underpaint-studio";
+const collection = expansion ? "xenobloom" : "underpaint-studio";
 process.env.XDG_DATA_HOME = join(temp, "empty");
 delete process.env.UNDERPAINT_RECORD_HISTORY;
 function open() {
@@ -51,9 +53,11 @@ function open() {
 }
 
 const native = new Set(["studio", "procedural"]);
-const original =
-  "LynnColeArt • Underpaint Studio\nInk Pearl, Reed Rake, Tidal Wash, Round Ink, Soft Round and Square Stamp.\nThese six presets are available under the MIT License.\n\n" +
-  text("LICENSE");
+const original = expansion
+  ? "Xenobloom • LynnColeArt\nAll sixteen brushes are MIT licensed.\n\n" +
+    text("LICENSE")
+  : "LynnColeArt • Underpaint Studio\nInk Pearl, Reed Rake, Tidal Wash, Round Ink, Soft Round and Square Stamp.\nThese six presets are available under the MIT License.\n\n" +
+    text("LICENSE");
 
 function pack(id, items) {
   const dir = join(temp, id);
@@ -150,7 +154,10 @@ async function build() {
   } finally {
     close();
   }
-  assert.equal(new Set(items.map((i) => i.preset.id)).size, 45);
+  assert.equal(
+    new Set(items.map((i) => i.preset.id)).size,
+    expansion ? 16 : 45,
+  );
   return items;
 }
 
@@ -275,13 +282,22 @@ async function exchange(all, singles, items) {
     });
   }
   try {
-    await convert(all, "krita/Underpaint.bundle", items);
-    await convert(all, "abr/Underpaint.abr", items);
+    await convert(
+      all,
+      expansion ? "krita/Xenobloom.bundle" : "krita/Underpaint.bundle",
+      items,
+    );
+    await convert(
+      all,
+      expansion ? "abr/Xenobloom.abr" : "abr/Underpaint.abr",
+      items,
+    );
     const names = [];
     for (const [pack, [item]] of singles) {
       const id = item.preset.id;
       await convert(pack, "krita/presets/" + id + ".kpp", [item]);
-      await convert(pack, "mypaint/Underpaint/" + id + ".myb", [item]);
+      if (!expansion)
+        await convert(pack, "mypaint/Underpaint/" + id + ".myb", [item]);
       names.push("Underpaint/" + id);
       if (item.masks.length > 1)
         await convert(pack, "gimp/pipes/" + id + ".gih", [item]);
@@ -296,10 +312,11 @@ async function exchange(all, singles, items) {
       mkdirSync(join(target, ".."), { recursive: true });
       write(target, read(join(temp, target)));
     }
-    write(
-      "exchange/mypaint/order.conf",
-      "Group: Underpaint\n" + names.join("\n") + "\n",
-    );
+    if (!expansion)
+      write(
+        "exchange/mypaint/order.conf",
+        "Group: Underpaint\n" + names.join("\n") + "\n",
+      );
     write("exchange/report.json", JSON.stringify(results, null, 2) + "\n");
     console.log(results.length, "interchange files verified");
   } finally {
