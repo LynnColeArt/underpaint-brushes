@@ -1,5 +1,25 @@
 # Underpaint Brushes
 
+125 editable brushes across Studio, Atlas and Xenobloom. Pick a collection to see its pressure sweeps and recipes.
+
+## New in 1.2 · 80 MIT-licensed brushes
+
+[Download all nine expansion packs](https://github.com/LynnColeArt/underpaint-brushes/releases/download/v1.2.0/Expansion-Underpaint.zip) · [Individual packs, Krita, GIMP, ABR and PNG](https://github.com/LynnColeArt/underpaint-brushes/releases/tag/v1.2.0)
+
+Unzip the kit and install the packs you want through **File → Brush Studio → Install or import brushes**. Restart Underpaint after installation. The original Studio pack below remains a separate download.
+
+[**Atlas**](atlas/) contains 64 brushes in eight collections. Try Kraken from Bestiary, Solar Wind from Event Horizon or High Pass from Cartographer.
+
+![Atlas brush index](atlas/Atlas.png)
+
+[**Xenobloom**](xenobloom/) adds 16 brushes with 37 tips, including Many Eyes and Glass Reef.
+
+![Xenobloom dabs and pressure sweeps](xenobloom/Xenobloom.png)
+
+Both [Atlas](atlas/LICENSE) and [Xenobloom](xenobloom/LICENSE) are MIT licensed. Run `./expansion-release.sh /tmp/new-brush-kits` to check the source files and package all five formats.
+
+## Studio · original collection
+
 45 editable brushes, from fine ink and dry bristles to fog and impasto. Compare each dab and pressure sweep below, or choose a download for your painting app.
 
 | Application | Download | What you get |
